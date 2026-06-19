@@ -1,16 +1,51 @@
-# React + Vite
+# CouponHub - Coupon & Deals Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CouponHub is a responsive coupon and deals platform built using React and Vite. The website helps users discover the latest discount coupons, promo codes, and special offers from various categories such as Education, Medical, Electronics, Fashion, Food, and more.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Browse coupons by category
+* Premium coupon highlights
+* Responsive design for mobile, tablet, and desktop
+* Coupon code copy functionality
+* Search and filter coupons
+* Attractive banners and offer cards
+* Category-wise coupon listing
+* Modern UI with React components
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* Vite
+* JavaScript
+* HTML5
+* CSS3
+* React Router DOM
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Home Page
+* Category Pages
+* Coupon Cards
+* Premium Offers Section
+* Search & Filter Features
+* Responsive Navigation Bar
+
+## Installation
+
+1. Clone the repository
+2. Install dependencies
+
+```bash
+npm install
+```
+
+3. Start the development server
+
+```bash
+npm run dev
+```
+
+4. Open the local server URL in your browser
+
+
