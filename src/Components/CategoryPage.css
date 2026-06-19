@@ -1,0 +1,153 @@
+/* Category Page Styles */
+.category-page {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+   padding: 10px 5px;
+  gap:20px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+/* Category Header */
+.category-header {
+  position: relative;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #ecf0f1;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  margin-bottom: 15px;
+  background: #34495e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #2c3e50;
+  transform: translateX(-2px);
+}
+
+.category-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #2c3e50;
+  margin: 12px 0 8px 0;
+  text-transform: capitalize;
+}
+
+.coupon-count {
+  font-size: 14px;
+  color: #7f8c8d;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Filter Info */
+.filter-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.filter-tag {
+  display: inline-block;
+  background: #e8f4f8;
+  color: #2c3e50;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Coupons Grid */
+.coupons-grid {
+  display: grid;
+  
+  grid-template-columns: repeat(4, minmax(320px, 1fr));
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+/* No Results */
+.no-results {
+  text-align: center;
+  padding: 60px 20px;
+  color: #7f8c8d;
+  font-size: 16px;
+}
+
+.error-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  padding: 20px;
+  text-align: center;
+}
+
+.error-container h2 {
+  font-size: 24px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* Responsive Design */
+/* Tablet: 2 columns */
+@media (max-width: 1024px) {
+  .coupons-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .category-title {
+    font-size: 28px;
+  }
+}
+
+/* Mobile: 2 columns */
+@media (max-width: 768px) {
+  .category-page {
+    padding: 15px;
+  }
+
+  .category-header {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+  }
+
+  .category-title {
+    font-size: 24px;
+  }
+
+  .coupon-count {
+    font-size: 13px;
+  }
+
+  .coupons-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .filter-info {
+    margin-bottom: 20px;
+  }
+
+  .back-btn {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}
